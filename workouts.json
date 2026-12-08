@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "updatedAt": "2026-12-08",
   "workouts": [
     {
@@ -15,7 +15,7 @@
         { "name": "Single-Arm Dumbbell Row", "sets": 2, "reps": 12, "repLabel": "reps per side", "weight": 20, "restSeconds": 90, "cue": "Free hand on the bench, back flat, no twisting." },
         { "name": "Band Pull-Aparts", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 60, "cue": "Arms straight at chest height, squeeze the shoulder blades together." },
         { "name": "Hammer Curls", "sets": 2, "reps": 12, "weight": 10, "restSeconds": 60, "cue": "Thumbs up, no swinging. Stop if either elbow complains." },
-        { "name": "Supported Tricep Kickbacks", "sets": 2, "reps": 12, "repLabel": "reps per side", "weight": 10, "restSeconds": 60, "cue": "Free hand on the bench so your back is supported.", "image": "tricep-kickbacks" },
+        { "name": "Supported Tricep Kickbacks", "sets": 2, "reps": 12, "repLabel": "reps per side", "weight": 10, "restSeconds": 60, "cue": "Free hand on the bench so your back is supported." },
         { "name": "Bird Dogs", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Slow. Keep the low back still, don't let it sag or twist." },
         { "name": "Plank Hold", "sets": 2, "reps": 20, "repLabel": "seconds", "weight": 0, "restSeconds": 45, "cue": "Straight line, hips level. From the knees is fine." }
       ]
@@ -29,8 +29,8 @@
         { "name": "Bench Squats", "sets": 2, "reps": 10, "weight": 0, "restSeconds": 90, "cue": "Sit back to the bench and stand up. Only as deep as the right knee allows, no pain." },
         { "name": "Glute Bridges", "sets": 3, "reps": 12, "weight": 0, "restSeconds": 60, "cue": "Squeeze the glutes at the top. Don't arch the low back." },
         { "name": "Wall Sit", "sets": 3, "reps": 20, "repLabel": "seconds", "weight": 0, "restSeconds": 60, "cue": "Shallow, knees well short of 90 degrees. A mild tendon ache is OK, sharp pain is not." },
-        { "name": "Two-Leg Calf Raises", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 45, "cue": "Slow up, slow down. Dip as far as feels right today.", "image": "dumbbell-calf-raises" },
-        { "name": "Single-Leg Calf Raises", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Hold something for balance. Slow on the way down.", "image": "dumbbell-calf-raises" },
+        { "name": "Two-Leg Calf Raises", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 45, "cue": "Slow up, slow down. Dip as far as feels right today." },
+        { "name": "Single-Leg Calf Raises", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Hold something for balance. Slow on the way down." },
         { "name": "Band Ankle Turn-Outs", "sets": 2, "reps": 15, "repLabel": "reps per foot", "weight": 0, "restSeconds": 30 },
         { "name": "Band Ankle Turn-Ins", "sets": 2, "reps": 15, "repLabel": "reps per foot", "weight": 0, "restSeconds": 30 },
         { "name": "Dead Bugs", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Low back pressed into the floor. Smaller range if the right hip flexor complains." },
@@ -42,8 +42,8 @@
       "name": "Foot & Calf Routine",
       "description": "Your plantar fasciitis routine, for days you aren't lifting.",
       "exercises": [
-        { "name": "Two-Leg Calf Raises", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 45, "cue": "Slow up, slow down. Dip as far as feels right today.", "image": "dumbbell-calf-raises" },
-        { "name": "Single-Leg Calf Raises", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Hold something for balance. Slow on the way down.", "image": "dumbbell-calf-raises" },
+        { "name": "Two-Leg Calf Raises", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 45, "cue": "Slow up, slow down. Dip as far as feels right today." },
+        { "name": "Single-Leg Calf Raises", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Hold something for balance. Slow on the way down." },
         { "name": "Band Ankle Turn-Outs", "sets": 2, "reps": 15, "repLabel": "reps per foot", "weight": 0, "restSeconds": 30 },
         { "name": "Band Ankle Turn-Ins", "sets": 2, "reps": 15, "repLabel": "reps per foot", "weight": 0, "restSeconds": 30 }
       ]
