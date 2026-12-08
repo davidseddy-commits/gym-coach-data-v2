@@ -1,13 +1,13 @@
 {
-  "version": 11,
+  "version": 12,
   "updatedAt": "2026-12-08",
   "workouts": [
     {
       "id": "upper-a",
-      "name": "Upper Day",
-      "description": "Joint-friendly upper body. Nothing overhead, nothing bent over unsupported.",
+      "name": "Gym: Upper Day",
+      "description": "HOA gym. Dumbbells, bench, lat pulldown and a band. Nothing overhead.",
       "exercises": [
-        { "name": "Warm-Up: Easy Bike or Walk", "sets": 1, "reps": 5, "repLabel": "minutes", "weight": 0, "restSeconds": 30 },
+        { "name": "Warm-Up: Easy Bike or Elliptical", "sets": 1, "reps": 5, "repLabel": "minutes", "weight": 0, "restSeconds": 30, "cue": "Easy pace. You should be able to talk the whole time.", "image": "warm-up-cardio" },
         { "name": "Arm Circles", "sets": 1, "reps": 30, "repLabel": "seconds", "weight": 0, "restSeconds": 30, "cue": "Small, slow circles below shoulder height." },
         { "name": "Band External Rotation", "sets": 2, "reps": 12, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Elbow pinned to your side, rotate the forearm outward. Light band." },
         { "name": "Lat Pulldown", "sets": 2, "reps": 12, "weight": 40, "restSeconds": 90, "cue": "Pull to the upper chest, never behind the neck. Skip it if the shoulder pinches." },
@@ -22,11 +22,44 @@
     },
     {
       "id": "lower-a",
-      "name": "Lower Day",
-      "description": "Knee- and back-friendly lower body, with your calf and ankle work built in.",
+      "name": "Gym: Lower Day",
+      "description": "HOA gym. Knee- and back-friendly, with your calf and ankle work built in.",
       "exercises": [
-        { "name": "Warm-Up: Easy Bike or Walk", "sets": 1, "reps": 5, "repLabel": "minutes", "weight": 0, "restSeconds": 30 },
+        { "name": "Warm-Up: Easy Bike or Elliptical", "sets": 1, "reps": 5, "repLabel": "minutes", "weight": 0, "restSeconds": 30, "cue": "Easy pace. You should be able to talk the whole time.", "image": "warm-up-cardio" },
         { "name": "Bench Squats", "sets": 2, "reps": 10, "weight": 0, "restSeconds": 90, "cue": "Sit back to the bench and stand up. Only as deep as the right knee allows, no pain." },
+        { "name": "Glute Bridges", "sets": 3, "reps": 12, "weight": 0, "restSeconds": 60, "cue": "Squeeze the glutes at the top. Don't arch the low back." },
+        { "name": "Wall Sit", "sets": 3, "reps": 20, "repLabel": "seconds", "weight": 0, "restSeconds": 60, "cue": "Shallow, knees well short of 90 degrees. A mild tendon ache is OK, sharp pain is not." },
+        { "name": "Two-Leg Calf Raises", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 45, "cue": "Slow up, slow down. Dip as far as feels right today." },
+        { "name": "Single-Leg Calf Raises", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Hold something for balance. Slow on the way down." },
+        { "name": "Band Ankle Turn-Outs", "sets": 2, "reps": 15, "repLabel": "reps per foot", "weight": 0, "restSeconds": 30 },
+        { "name": "Band Ankle Turn-Ins", "sets": 2, "reps": 15, "repLabel": "reps per foot", "weight": 0, "restSeconds": 30 },
+        { "name": "Dead Bugs", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Low back pressed into the floor. Smaller range if the right hip flexor complains." },
+        { "name": "Side Plank Hold", "sets": 2, "reps": 15, "repLabel": "seconds per side", "weight": 0, "restSeconds": 45, "cue": "From the knees is fine. Skip it if the shoulder is sore." }
+      ]
+    },
+    {
+      "id": "home-upper",
+      "name": "Home: Upper Day",
+      "description": "At home with a band and a counter. Nothing overhead.",
+      "exercises": [
+        { "name": "Warm-Up: Easy Walk or March in Place", "sets": 1, "reps": 5, "repLabel": "minutes", "weight": 0, "restSeconds": 30, "cue": "Easy pace. Stop if the foot flares up.", "image": "warm-up-march" },
+        { "name": "Arm Circles", "sets": 1, "reps": 30, "repLabel": "seconds", "weight": 0, "restSeconds": 30, "cue": "Small, slow circles below shoulder height." },
+        { "name": "Band External Rotation", "sets": 2, "reps": 12, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Elbow pinned to your side, rotate the forearm outward. Light band." },
+        { "name": "Incline Push-Ups", "sets": 2, "reps": 10, "weight": 0, "restSeconds": 90, "cue": "Hands on a counter or sturdy table, body in a straight line. Elbows about 45 degrees from your sides." },
+        { "name": "Band Rows", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 90, "cue": "Band anchored at chest height. Sit or stand tall, pull elbows straight back, squeeze the shoulder blades." },
+        { "name": "Band Pull-Aparts", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 60, "cue": "Arms straight at chest height, squeeze the shoulder blades together." },
+        { "name": "Band Hammer Curls", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 60, "cue": "Stand on the band, thumbs up, no swinging. Stop if either elbow complains." },
+        { "name": "Bird Dogs", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Slow. Keep the low back still, don't let it sag or twist." },
+        { "name": "Plank Hold", "sets": 2, "reps": 20, "repLabel": "seconds", "weight": 0, "restSeconds": 45, "cue": "Straight line, hips level. From the knees is fine." }
+      ]
+    },
+    {
+      "id": "home-lower",
+      "name": "Home: Lower Day",
+      "description": "At home with a chair, a wall, a step and a band.",
+      "exercises": [
+        { "name": "Warm-Up: Easy Walk or March in Place", "sets": 1, "reps": 5, "repLabel": "minutes", "weight": 0, "restSeconds": 30, "cue": "Easy pace. Stop if the foot flares up.", "image": "warm-up-march" },
+        { "name": "Chair Squats", "sets": 2, "reps": 10, "weight": 0, "restSeconds": 90, "cue": "Sit back to a sturdy chair and stand up. Only as deep as the right knee allows, no pain.", "image": "bench-squats" },
         { "name": "Glute Bridges", "sets": 3, "reps": 12, "weight": 0, "restSeconds": 60, "cue": "Squeeze the glutes at the top. Don't arch the low back." },
         { "name": "Wall Sit", "sets": 3, "reps": 20, "repLabel": "seconds", "weight": 0, "restSeconds": 60, "cue": "Shallow, knees well short of 90 degrees. A mild tendon ache is OK, sharp pain is not." },
         { "name": "Two-Leg Calf Raises", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 45, "cue": "Slow up, slow down. Dip as far as feels right today." },
