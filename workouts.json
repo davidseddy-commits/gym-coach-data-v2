@@ -1,72 +1,53 @@
 {
-  "version": 5,
+  "version": 6,
   "updatedAt": "2026-12-08",
   "workouts": [
     {
-      "id": "full-body-bodyweight",
-      "name": "Full Body Bodyweight",
-      "description": "No equipment, ~40-45 min full body",
+      "id": "upper-a",
+      "name": "Upper Day",
+      "description": "Starter upper body: pull, push, shoulders, core. Easy effort.",
       "exercises": [
-        { "name": "Jumping Jacks", "sets": 3, "reps": 45, "repLabel": "seconds", "weight": 0, "restSeconds": 45 },
-        { "name": "Bodyweight Squats", "sets": 3, "reps": 20, "weight": 0, "restSeconds": 60 },
-        { "name": "Push-Ups", "sets": 3, "reps": 15, "weight": 0, "restSeconds": 60 },
-        { "name": "Reverse Lunges", "sets": 3, "reps": 20, "weight": 0, "restSeconds": 60 },
-        { "name": "Pike Push-Ups", "sets": 3, "reps": 10, "weight": 0, "restSeconds": 60 },
-        { "name": "Glute Bridges", "sets": 3, "reps": 20, "weight": 0, "restSeconds": 60 },
-        { "name": "Mountain Climbers", "sets": 3, "reps": 30, "repLabel": "seconds", "weight": 0, "restSeconds": 60 },
-        { "name": "Tricep Dips", "sets": 3, "reps": 12, "weight": 0, "restSeconds": 60 },
-        { "name": "Wall Sit", "sets": 3, "reps": 45, "repLabel": "seconds", "weight": 0, "restSeconds": 60 },
-        { "name": "Plank Hold", "sets": 3, "reps": 45, "repLabel": "seconds", "weight": 0, "restSeconds": 45 },
-        { "name": "Bicycle Crunches", "sets": 3, "reps": 15, "weight": 0, "restSeconds": 45 },
-        { "name": "Burpees", "sets": 3, "reps": 8, "weight": 0, "restSeconds": 60 }
+        { "name": "Warm-Up: Easy Bike or Walk", "sets": 1, "reps": 5, "repLabel": "minutes", "weight": 0, "restSeconds": 30 },
+        { "name": "Arm Circles", "sets": 1, "reps": 30, "repLabel": "seconds", "weight": 0, "restSeconds": 30 },
+        { "name": "Lat Pulldown", "sets": 2, "reps": 12, "weight": 50, "restSeconds": 90 },
+        { "name": "Dumbbell Bench Press", "sets": 2, "reps": 12, "weight": 25, "restSeconds": 90 },
+        { "name": "Single-Arm Dumbbell Row", "sets": 2, "reps": 12, "repLabel": "reps per side", "weight": 25, "restSeconds": 90 },
+        { "name": "Dumbbell Shoulder Press", "sets": 2, "reps": 10, "weight": 15, "restSeconds": 90 },
+        { "name": "Dumbbell Reverse Flyes", "sets": 2, "reps": 12, "weight": 5, "restSeconds": 60 },
+        { "name": "Dumbbell Bicep Curls", "sets": 2, "reps": 12, "weight": 15, "restSeconds": 60 },
+        { "name": "Tricep Kickbacks", "sets": 2, "reps": 12, "weight": 10, "restSeconds": 60 },
+        { "name": "Bird Dogs", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45 },
+        { "name": "Plank Hold", "sets": 2, "reps": 20, "repLabel": "seconds", "weight": 0, "restSeconds": 45 }
       ]
     },
     {
-      "id": "pushups-situps",
-      "name": "Push-Ups & Sit-Ups",
-      "description": "Sync test from PC - Dec 8",
+      "id": "lower-a",
+      "name": "Lower Day",
+      "description": "Starter lower body: squat, hinge, glutes, calves, core. No jumping.",
       "exercises": [
-        { "name": "Push-Ups", "sets": 3, "reps": 15, "weight": 0, "restSeconds": 60 },
-        { "name": "Sit-Ups", "sets": 3, "reps": 20, "weight": 0, "restSeconds": 60 }
+        { "name": "Warm-Up: Easy Bike or Walk", "sets": 1, "reps": 5, "repLabel": "minutes", "weight": 0, "restSeconds": 30 },
+        { "name": "Ankle Circles", "sets": 1, "reps": 10, "repLabel": "circles each way per foot", "weight": 0, "restSeconds": 30 },
+        { "name": "Goblet Squats", "sets": 2, "reps": 10, "weight": 25, "restSeconds": 90 },
+        { "name": "Dumbbell Romanian Deadlifts", "sets": 2, "reps": 10, "weight": 20, "restSeconds": 90 },
+        { "name": "Glute Bridges", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 60 },
+        { "name": "Dumbbell Step-Ups", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 60 },
+        { "name": "Slow Calf Raises", "sets": 3, "reps": 12, "weight": 0, "restSeconds": 60 },
+        { "name": "Seated Calf Raises", "sets": 2, "reps": 15, "weight": 20, "restSeconds": 60 },
+        { "name": "Dead Bugs", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45 },
+        { "name": "Side Plank Hold", "sets": 2, "reps": 15, "repLabel": "seconds per side", "weight": 0, "restSeconds": 45 },
+        { "name": "Wall Calf Stretch", "sets": 2, "reps": 30, "repLabel": "seconds per side", "weight": 0, "restSeconds": 15 }
       ]
     },
     {
-      "id": "upper-body-a",
-      "name": "Upper Body A",
-      "description": "Chest, shoulders & triceps",
+      "id": "foot-calf",
+      "name": "Foot & Calf Routine",
+      "description": "Placeholder plantar fasciitis routine. To be replaced with your own.",
       "exercises": [
-        { "name": "Dumbbell Bench Press", "sets": 3, "reps": 12, "weight": 30, "restSeconds": 90 },
-        { "name": "Dumbbell Shoulder Press", "sets": 3, "reps": 10, "weight": 15, "restSeconds": 90 },
-        { "name": "Dumbbell Lateral Raises", "sets": 3, "reps": 12, "weight": 10, "restSeconds": 60 },
-        { "name": "Dumbbell Flyes", "sets": 3, "reps": 10, "weight": 25, "restSeconds": 60 },
-        { "name": "Overhead Tricep Extension", "sets": 3, "reps": 10, "weight": 25, "restSeconds": 60 },
-        { "name": "Tricep Kickbacks", "sets": 3, "reps": 10, "weight": 15, "restSeconds": 60 }
-      ]
-    },
-    {
-      "id": "lower-body-a",
-      "name": "Lower Body A",
-      "description": "Squats, lunges & RDLs",
-      "exercises": [
-        { "name": "Goblet Squats", "sets": 3, "reps": 12, "weight": 40, "restSeconds": 90 },
-        { "name": "Dumbbell Romanian Deadlifts", "sets": 3, "reps": 10, "weight": 35, "restSeconds": 90 },
-        { "name": "Walking Lunges", "sets": 3, "reps": 12, "weight": 25, "restSeconds": 90 },
-        { "name": "Dumbbell Step-Ups", "sets": 3, "reps": 10, "weight": 25, "restSeconds": 60 },
-        { "name": "Dumbbell Calf Raises", "sets": 3, "reps": 15, "weight": 30, "restSeconds": 45 },
-        { "name": "Sumo Squats", "sets": 3, "reps": 12, "weight": 35, "restSeconds": 60 }
-      ]
-    },
-    {
-      "id": "core-a",
-      "name": "Core A",
-      "description": "Planks, crunches & twists",
-      "exercises": [
-        { "name": "Plank Hold", "sets": 3, "reps": 45, "repLabel": "seconds", "weight": 0, "restSeconds": 45 },
-        { "name": "Bicycle Crunches", "sets": 3, "reps": 20, "weight": 0, "restSeconds": 45 },
-        { "name": "Russian Twists", "sets": 3, "reps": 20, "weight": 15, "restSeconds": 45 },
-        { "name": "Dead Bugs", "sets": 3, "reps": 12, "weight": 0, "restSeconds": 45 },
-        { "name": "Side Plank Hold", "sets": 2, "reps": 30, "repLabel": "seconds per side", "weight": 0, "restSeconds": 30 },
-        { "name": "Leg Raises", "sets": 3, "reps": 15, "weight": 0, "restSeconds": 45 }
+        { "name": "Ankle Circles", "sets": 1, "reps": 10, "repLabel": "circles each way per foot", "weight": 0, "restSeconds": 15 },
+        { "name": "Slow Calf Raises", "sets": 3, "reps": 12, "weight": 0, "restSeconds": 45 },
+        { "name": "Seated Calf Raises", "sets": 2, "reps": 15, "weight": 20, "restSeconds": 45 },
+        { "name": "Towel Toe Curls", "sets": 2, "reps": 15, "repLabel": "reps per foot", "weight": 0, "restSeconds": 30 },
+        { "name": "Wall Calf Stretch", "sets": 2, "reps": 30, "repLabel": "seconds per side", "weight": 0, "restSeconds": 15 }
       ]
     }
   ]
