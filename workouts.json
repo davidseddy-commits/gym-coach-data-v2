@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "updatedAt": "2026-05-08",
+  "version": 5,
+  "updatedAt": "2026-12-08",
   "workouts": [
     {
       "id": "full-body-bodyweight",
@@ -24,7 +24,7 @@
     {
       "id": "pushups-situps",
       "name": "Push-Ups & Sit-Ups",
-      "description": "Quick cloud-sync test",
+      "description": "Sync test from PC - Dec 8",
       "exercises": [
         { "name": "Push-Ups", "sets": 3, "reps": 15, "weight": 0, "restSeconds": 60 },
         { "name": "Sit-Ups", "sets": 3, "reps": 20, "weight": 0, "restSeconds": 60 }
