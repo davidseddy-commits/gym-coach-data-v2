@@ -1,53 +1,51 @@
 {
-  "version": 6,
+  "version": 7,
   "updatedAt": "2026-12-08",
   "workouts": [
     {
       "id": "upper-a",
       "name": "Upper Day",
-      "description": "Starter upper body: pull, push, shoulders, core. Easy effort.",
+      "description": "Joint-friendly upper body. Nothing overhead, nothing bent over unsupported.",
       "exercises": [
         { "name": "Warm-Up: Easy Bike or Walk", "sets": 1, "reps": 5, "repLabel": "minutes", "weight": 0, "restSeconds": 30 },
-        { "name": "Arm Circles", "sets": 1, "reps": 30, "repLabel": "seconds", "weight": 0, "restSeconds": 30 },
-        { "name": "Lat Pulldown", "sets": 2, "reps": 12, "weight": 50, "restSeconds": 90 },
-        { "name": "Dumbbell Bench Press", "sets": 2, "reps": 12, "weight": 25, "restSeconds": 90 },
-        { "name": "Single-Arm Dumbbell Row", "sets": 2, "reps": 12, "repLabel": "reps per side", "weight": 25, "restSeconds": 90 },
-        { "name": "Dumbbell Shoulder Press", "sets": 2, "reps": 10, "weight": 15, "restSeconds": 90 },
-        { "name": "Dumbbell Reverse Flyes", "sets": 2, "reps": 12, "weight": 5, "restSeconds": 60 },
-        { "name": "Dumbbell Bicep Curls", "sets": 2, "reps": 12, "weight": 15, "restSeconds": 60 },
-        { "name": "Tricep Kickbacks", "sets": 2, "reps": 12, "weight": 10, "restSeconds": 60 },
-        { "name": "Bird Dogs", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45 },
-        { "name": "Plank Hold", "sets": 2, "reps": 20, "repLabel": "seconds", "weight": 0, "restSeconds": 45 }
+        { "name": "Arm Circles", "sets": 1, "reps": 30, "repLabel": "seconds", "weight": 0, "restSeconds": 30, "cue": "Small, slow circles below shoulder height." },
+        { "name": "Band External Rotation", "sets": 2, "reps": 12, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Elbow pinned to your side, rotate the forearm outward. Light band." },
+        { "name": "Lat Pulldown", "sets": 2, "reps": 12, "weight": 40, "restSeconds": 90, "cue": "Pull to the upper chest, never behind the neck. Skip it if the shoulder pinches." },
+        { "name": "Dumbbell Bench Press", "sets": 2, "reps": 12, "weight": 25, "restSeconds": 90, "cue": "Elbows about 45 degrees from your sides, not flared." },
+        { "name": "Single-Arm Dumbbell Row", "sets": 2, "reps": 12, "repLabel": "reps per side", "weight": 20, "restSeconds": 90, "cue": "Free hand on the bench, back flat, no twisting." },
+        { "name": "Band Pull-Aparts", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 60, "cue": "Arms straight at chest height, squeeze the shoulder blades together." },
+        { "name": "Hammer Curls", "sets": 2, "reps": 12, "weight": 10, "restSeconds": 60, "cue": "Thumbs up, no swinging. Stop if either elbow complains." },
+        { "name": "Supported Tricep Kickbacks", "sets": 2, "reps": 12, "repLabel": "reps per side", "weight": 10, "restSeconds": 60, "cue": "Free hand on the bench so your back is supported." },
+        { "name": "Bird Dogs", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Slow. Keep the low back still, don't let it sag or twist." },
+        { "name": "Plank Hold", "sets": 2, "reps": 20, "repLabel": "seconds", "weight": 0, "restSeconds": 45, "cue": "Straight line, hips level. From the knees is fine." }
       ]
     },
     {
       "id": "lower-a",
       "name": "Lower Day",
-      "description": "Starter lower body: squat, hinge, glutes, calves, core. No jumping.",
+      "description": "Knee- and back-friendly lower body, with your calf and ankle work built in.",
       "exercises": [
         { "name": "Warm-Up: Easy Bike or Walk", "sets": 1, "reps": 5, "repLabel": "minutes", "weight": 0, "restSeconds": 30 },
-        { "name": "Ankle Circles", "sets": 1, "reps": 10, "repLabel": "circles each way per foot", "weight": 0, "restSeconds": 30 },
-        { "name": "Goblet Squats", "sets": 2, "reps": 10, "weight": 25, "restSeconds": 90 },
-        { "name": "Dumbbell Romanian Deadlifts", "sets": 2, "reps": 10, "weight": 20, "restSeconds": 90 },
-        { "name": "Glute Bridges", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 60 },
-        { "name": "Dumbbell Step-Ups", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 60 },
-        { "name": "Slow Calf Raises", "sets": 3, "reps": 12, "weight": 0, "restSeconds": 60 },
-        { "name": "Seated Calf Raises", "sets": 2, "reps": 15, "weight": 20, "restSeconds": 60 },
-        { "name": "Dead Bugs", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45 },
-        { "name": "Side Plank Hold", "sets": 2, "reps": 15, "repLabel": "seconds per side", "weight": 0, "restSeconds": 45 },
-        { "name": "Wall Calf Stretch", "sets": 2, "reps": 30, "repLabel": "seconds per side", "weight": 0, "restSeconds": 15 }
+        { "name": "Bench Squats", "sets": 2, "reps": 10, "weight": 0, "restSeconds": 90, "cue": "Sit back to the bench and stand up. Only as deep as the right knee allows, no pain." },
+        { "name": "Glute Bridges", "sets": 3, "reps": 12, "weight": 0, "restSeconds": 60, "cue": "Squeeze the glutes at the top. Don't arch the low back." },
+        { "name": "Wall Sit", "sets": 3, "reps": 20, "repLabel": "seconds", "weight": 0, "restSeconds": 60, "cue": "Shallow, knees well short of 90 degrees. A mild tendon ache is OK, sharp pain is not." },
+        { "name": "Two-Leg Calf Raises", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 45, "cue": "Slow up, slow down. Dip as far as feels right today." },
+        { "name": "Single-Leg Calf Raises", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Hold something for balance. Slow on the way down." },
+        { "name": "Band Ankle Turn-Outs", "sets": 2, "reps": 15, "repLabel": "reps per foot", "weight": 0, "restSeconds": 30 },
+        { "name": "Band Ankle Turn-Ins", "sets": 2, "reps": 15, "repLabel": "reps per foot", "weight": 0, "restSeconds": 30 },
+        { "name": "Dead Bugs", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Low back pressed into the floor. Smaller range if the right hip flexor complains." },
+        { "name": "Side Plank Hold", "sets": 2, "reps": 15, "repLabel": "seconds per side", "weight": 0, "restSeconds": 45, "cue": "From the knees is fine. Skip it if the shoulder is sore." }
       ]
     },
     {
       "id": "foot-calf",
       "name": "Foot & Calf Routine",
-      "description": "Placeholder plantar fasciitis routine. To be replaced with your own.",
+      "description": "Your plantar fasciitis routine, for days you aren't lifting.",
       "exercises": [
-        { "name": "Ankle Circles", "sets": 1, "reps": 10, "repLabel": "circles each way per foot", "weight": 0, "restSeconds": 15 },
-        { "name": "Slow Calf Raises", "sets": 3, "reps": 12, "weight": 0, "restSeconds": 45 },
-        { "name": "Seated Calf Raises", "sets": 2, "reps": 15, "weight": 20, "restSeconds": 45 },
-        { "name": "Towel Toe Curls", "sets": 2, "reps": 15, "repLabel": "reps per foot", "weight": 0, "restSeconds": 30 },
-        { "name": "Wall Calf Stretch", "sets": 2, "reps": 30, "repLabel": "seconds per side", "weight": 0, "restSeconds": 15 }
+        { "name": "Two-Leg Calf Raises", "sets": 2, "reps": 12, "weight": 0, "restSeconds": 45, "cue": "Slow up, slow down. Dip as far as feels right today." },
+        { "name": "Single-Leg Calf Raises", "sets": 2, "reps": 8, "repLabel": "reps per side", "weight": 0, "restSeconds": 45, "cue": "Hold something for balance. Slow on the way down." },
+        { "name": "Band Ankle Turn-Outs", "sets": 2, "reps": 15, "repLabel": "reps per foot", "weight": 0, "restSeconds": 30 },
+        { "name": "Band Ankle Turn-Ins", "sets": 2, "reps": 15, "repLabel": "reps per foot", "weight": 0, "restSeconds": 30 }
       ]
     }
   ]
